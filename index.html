@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+    <title>Frontend Mentor | Advice generator app</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.google.com/specimen/Manrope" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <div class="advice-card" role="region" aria-label="Advice generator">
+            <h1 class="advice-id">Advice #<span id="advice-number">117</span></h1>
+            <blockquote class="advice-text" id="advice-text">
+                "It is easy to sit up and take notice, what's difficult is getting up and taking action."
+            </blockquote>
+            
+            <div class="divider" aria-hidden="true">
+                <picture>
+                    <source media="(max-width: 768px)" srcset="./images/pattern-divider-mobile.svg">
+                    <img src="/images/pattern-divider-desktop.svg" alt="">
+                </picture>
+            </div>
+            
+            <button class="dice-button" id="dice-button" aria-label="Generate new advice">
+                <img src="./images/icon-dice.svg" alt="">
+            </button>
+        </div>
+        
+       
+    </main>
+    
+    <script async src="script.js"></script>
+</body>
+</html>
